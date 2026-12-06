@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muse Video Study</title>
+<style>
+  body{margin:0;background:#0b1020;color:#e8ecf8;font-family:system-ui,sans-serif;line-height:1.6}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 64px}
+  h1{font-size:2.2rem;margin:0 0 8px}
+  h2{margin-top:36px;font-size:1.3rem}
+  code,pre{background:#161d33;border-radius:8px}
+  code{padding:2px 6px}
+  pre{padding:16px;overflow-x:auto}
+  .note{background:#161d33;border-left:4px solid #ffcf40;padding:12px 16px;border-radius:0 8px 8px 0}
+</style>
+</head>
+<body>
+<main>
+  <h1>Muse Video Study</h1>
+  <p>Downloads a video from YouTube, Facebook, Instagram, TikTok, Bilibili,
+  or 1,700+ other supported sites and prepares it for Muse to study: the
+  video, extracted audio, still frames, a plain-text transcript from
+  subtitles, and the video metadata.</p>
+
+  <p class="note">This page is the project page. The study tool runs on Linux
+  through <code>setup.sh</code>; GitHub Pages only hosts this page.</p>
+
+  <h2>Set up and study</h2>
+  <pre>git clone &lt;this-repository-url&gt;
+cd muse-youtube-study
+./setup.sh
+./study.sh "https://www.youtube.com/watch?v=VIDEO_ID"</pre>
+
+  <h2>What each study folder contains</h2>
+  <ul>
+    <li><code>video.mp4</code> — the downloaded video</li>
+    <li><code>audio.mp3</code> — extracted audio</li>
+    <li><code>frames/</code> — still frames at a fixed interval</li>
+    <li><code>transcript.txt</code> — transcript from subtitles, when available</li>
+    <li><code>metadata.json</code> and <code>STUDY.md</code> — video details and summary</li>
+  </ul>
+</main>
+</body>
+</html>

@@ -1,0 +1,4 @@
+studies/
+__pycache__/
+.bin/
+*.part
